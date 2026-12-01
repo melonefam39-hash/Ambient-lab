@@ -1,0 +1,1 @@
+importScripts('engine.js');self.onmessage=async e=>{try{const bytes=await Aether.render(e.data,p=>postMessage({progress:p}));postMessage({bytes},[bytes])}catch(e){postMessage({error:e.message||String(e)})}};
